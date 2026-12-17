@@ -1,0 +1,8 @@
+{
+  "name": "FRAME PARK — デジタルクリエイティブアセットショップ",
+  "description": "映像クリエイター・フォトグラファー向けのLUT、DaVinci Resolveプラグイン、フォント、サウンド素材のダウンロード販売専門オンラインショップ＆サイト編集スタジオ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
